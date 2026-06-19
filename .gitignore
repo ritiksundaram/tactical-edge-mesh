@@ -1,0 +1,22 @@
+# secrets
+.env
+**/env.h
+
+# build artifacts
+build/
+dist/
+node_modules/
+
+# ditto sdk binaries (redownloaded by build)
+cpp-units/sdk/Ditto.h
+cpp-units/sdk/libditto.a
+cpp-units/sdk/Ditto.tar.gz
+cpp-units/sdk/DEPENDENCY_LICENSES.zip
+
+# ditto local store
+Documents/
+peers/
+*.cbor
+
+# os
+.DS_Store
